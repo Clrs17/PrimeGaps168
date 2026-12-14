@@ -1,0 +1,9 @@
+Witness: 9 x 1422 profiles, 1422 x 9 weights, and 1446 prices match both Lean literal sources.
+D/N and 40-subcells: 720 counts sum to 40^36; readD/readN and both rational bounds match.
+Lower gates: all 22 axis integers, three exact T_r values, caps, and weighted sum match C/L/K.
+Upper gates: 12 raw Lean readouts, 440 residue groups, CRT bounds, independent residues, and book ticks match.
+Low integral rows: all five rational bounds and all three 256-leaf trees match; 50 cells indexed.
+Geometry: all 60 branches, 344 chambers, 1166 parents, 3536 outer faces, and 1993 dual exclusions match.
+Parent trees: 1166 signed determinants, 13238 leaves, caps, units, and all 54 group budgets match.
+Price index: all 170 cells = 110 kernel-proved + 60 explicit HighIntegrals, with providers and rates.
+All certificate cross-checks passed.

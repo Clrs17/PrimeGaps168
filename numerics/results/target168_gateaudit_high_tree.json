@@ -1,0 +1,583 @@
+{
+ "scale": 1000000000000000000,
+ "count": 1211,
+ "sha256": "7b7505ffa5f72dd848b01962372a56f763d9a523b9f403d9136948b8dbbfe9bd",
+ "rows": [
+  {
+   "k": 6,
+   "T": 530000,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 4275730988463,
+     "lost_units": 0,
+     "error": 4.415880344625896e-21
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 5242904297000,
+     "lost_units": 0,
+     "error": 1.1392765427551246e-21
+    },
+    {
+     "k": 4,
+     "simplices": 12,
+     "units": 231834774282,
+     "lost_units": 0,
+     "error": 2.1539110315755202e-24
+    },
+    {
+     "k": 5,
+     "simplices": 20,
+     "units": 529094075617,
+     "lost_units": 0,
+     "error": 4.149945760848047e-25
+    },
+    {
+     "k": 6,
+     "simplices": 0,
+     "units": 0,
+     "lost_units": 0,
+     "error": 0.0
+    }
+   ]
+  },
+  {
+   "k": 7,
+   "T": 530350,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 5090902388854,
+     "lost_units": 0,
+     "error": 5.554515939343504e-21
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 5596059516938,
+     "lost_units": 0,
+     "error": 1.0626606309706085e-21
+    },
+    {
+     "k": 4,
+     "simplices": 12,
+     "units": 274193647958,
+     "lost_units": 0,
+     "error": 2.294745950360123e-24
+    },
+    {
+     "k": 5,
+     "simplices": 20,
+     "units": 626827920479,
+     "lost_units": 0,
+     "error": 5.968107191166365e-25
+    },
+    {
+     "k": 6,
+     "simplices": 0,
+     "units": 0,
+     "lost_units": 0,
+     "error": 0.0
+    }
+   ]
+  },
+  {
+   "k": 8,
+   "T": 530700,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 5892449637316,
+     "lost_units": 0,
+     "error": 6.0142659017393214e-21
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 6037070331245,
+     "lost_units": 0,
+     "error": 1.2629539889058738e-21
+    },
+    {
+     "k": 4,
+     "simplices": 12,
+     "units": 330883776187,
+     "lost_units": 0,
+     "error": 3.5987232757705245e-24
+    },
+    {
+     "k": 5,
+     "simplices": 20,
+     "units": 724230419775,
+     "lost_units": 0,
+     "error": 6.329356669084327e-25
+    },
+    {
+     "k": 6,
+     "simplices": 0,
+     "units": 0,
+     "lost_units": 0,
+     "error": 0.0
+    }
+   ]
+  },
+  {
+   "k": 9,
+   "T": 531000,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 6637475877802,
+     "lost_units": 0,
+     "error": 7.395619484593397e-21
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 6393338192789,
+     "lost_units": 0,
+     "error": 1.2650169640037901e-21
+    },
+    {
+     "k": 4,
+     "simplices": 12,
+     "units": 383405127989,
+     "lost_units": 0,
+     "error": 3.2070748910020046e-24
+    },
+    {
+     "k": 5,
+     "simplices": 20,
+     "units": 812793877240,
+     "lost_units": 0,
+     "error": 8.077807016847359e-25
+    },
+    {
+     "k": 6,
+     "simplices": 0,
+     "units": 0,
+     "lost_units": 0,
+     "error": 0.0
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "T": 531500,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 7865630972930,
+     "lost_units": 0,
+     "error": 8.857621403422502e-21
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 6944926066834,
+     "lost_units": 0,
+     "error": 1.3275162347675813e-21
+    },
+    {
+     "k": 4,
+     "simplices": 30,
+     "units": 496067956217,
+     "lost_units": 0,
+     "error": 4.1968015787228106e-24
+    },
+    {
+     "k": 5,
+     "simplices": 81,
+     "units": 942011941454,
+     "lost_units": 0,
+     "error": 8.743993827173725e-25
+    },
+    {
+     "k": 6,
+     "simplices": 0,
+     "units": 0,
+     "lost_units": 0,
+     "error": 0.0
+    }
+   ]
+  },
+  {
+   "k": 11,
+   "T": 532000,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 9148731497603,
+     "lost_units": 0,
+     "error": 1.0451382413258866e-20
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 7380615188012,
+     "lost_units": 0,
+     "error": 1.2787242231170937e-21
+    },
+    {
+     "k": 4,
+     "simplices": 31,
+     "units": 785757418865,
+     "lost_units": 0,
+     "error": 5.467342618395501e-24
+    },
+    {
+     "k": 5,
+     "simplices": 83,
+     "units": 919814553771,
+     "lost_units": 0,
+     "error": 8.345760617680507e-25
+    },
+    {
+     "k": 6,
+     "simplices": 1,
+     "units": 22,
+     "lost_units": 0,
+     "error": 8.992811961713608e-39
+    },
+    {
+     "k": 7,
+     "simplices": 1,
+     "units": 1,
+     "lost_units": 0,
+     "error": 4.368300908338197e-43
+    }
+   ]
+  },
+  {
+   "k": 12,
+   "T": 532500,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 10465417467461,
+     "lost_units": 0,
+     "error": 1.1330596080304611e-20
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 7832149965860,
+     "lost_units": 0,
+     "error": 1.6834194306246944e-21
+    },
+    {
+     "k": 4,
+     "simplices": 31,
+     "units": 1154398588860,
+     "lost_units": 0,
+     "error": 7.697040704007745e-24
+    },
+    {
+     "k": 5,
+     "simplices": 83,
+     "units": 850830762201,
+     "lost_units": 0,
+     "error": 7.23781839720119e-25
+    },
+    {
+     "k": 6,
+     "simplices": 1,
+     "units": 686815151,
+     "lost_units": 0,
+     "error": 1.9921955503408745e-31
+    },
+    {
+     "k": 7,
+     "simplices": 1,
+     "units": 578124,
+     "lost_units": 0,
+     "error": 2.1664190693073085e-35
+    }
+   ]
+  },
+  {
+   "k": 13,
+   "T": 533000,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 12425446980373,
+     "lost_units": 0,
+     "error": 1.3379463898058468e-20
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 8401666952598,
+     "lost_units": 0,
+     "error": 1.493996883501753e-21
+    },
+    {
+     "k": 4,
+     "simplices": 31,
+     "units": 1353796392043,
+     "lost_units": 0,
+     "error": 1.1277321788570533e-23
+    },
+    {
+     "k": 5,
+     "simplices": 83,
+     "units": 893730859146,
+     "lost_units": 0,
+     "error": 2.7036319383433333e-25
+    },
+    {
+     "k": 6,
+     "simplices": 1,
+     "units": 11952709479,
+     "lost_units": 0,
+     "error": 5.7360615108432746e-30
+    },
+    {
+     "k": 7,
+     "simplices": 1,
+     "units": 20181806,
+     "lost_units": 0,
+     "error": 5.206869117337751e-34
+    }
+   ]
+  },
+  {
+   "k": 14,
+   "T": 534000,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 4,
+     "units": 16530346430686,
+     "lost_units": 0,
+     "error": 1.8681123468283914e-20
+    },
+    {
+     "k": 3,
+     "simplices": 7,
+     "units": 9391141463262,
+     "lost_units": 0,
+     "error": 1.60610101543107e-21
+    },
+    {
+     "k": 4,
+     "simplices": 31,
+     "units": 939515981190,
+     "lost_units": 0,
+     "error": 8.200086195789365e-24
+    },
+    {
+     "k": 5,
+     "simplices": 85,
+     "units": 1159876893685,
+     "lost_units": 0,
+     "error": 1.660078287707293e-25
+    },
+    {
+     "k": 6,
+     "simplices": 1,
+     "units": 98641819233,
+     "lost_units": 0,
+     "error": 3.626968418638955e-29
+    },
+    {
+     "k": 7,
+     "simplices": 1,
+     "units": 395701476,
+     "lost_units": 0,
+     "error": 1.3185097610583915e-32
+    }
+   ]
+  },
+  {
+   "k": 15,
+   "T": 535000,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 3,
+     "units": 21106198104365,
+     "lost_units": 0,
+     "error": 1.9695855824910403e-20
+    },
+    {
+     "k": 3,
+     "simplices": 5,
+     "units": 10336439134942,
+     "lost_units": 0,
+     "error": 1.8921936296114657e-21
+    },
+    {
+     "k": 4,
+     "simplices": 27,
+     "units": 475146819913,
+     "lost_units": 0,
+     "error": 1.5789115432938393e-24
+    },
+    {
+     "k": 5,
+     "simplices": 82,
+     "units": 258057366291,
+     "lost_units": 0,
+     "error": 7.666865471061904e-26
+    },
+    {
+     "k": 6,
+     "simplices": 1,
+     "units": 172433648400,
+     "lost_units": 0,
+     "error": 4.318922607160337e-29
+    },
+    {
+     "k": 7,
+     "simplices": 1,
+     "units": 415205631,
+     "lost_units": 0,
+     "error": 1.1063941031987482e-32
+    },
+    {
+     "k": 8,
+     "simplices": 0,
+     "units": 0,
+     "lost_units": 0,
+     "error": 0.0
+    }
+   ]
+  },
+  {
+   "k": 16,
+   "T": 536000,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 3,
+     "units": 23238836400522,
+     "lost_units": 0,
+     "error": 2.564808797898027e-20
+    },
+    {
+     "k": 3,
+     "simplices": 5,
+     "units": 10433577514655,
+     "lost_units": 0,
+     "error": 1.6110396367467666e-21
+    },
+    {
+     "k": 4,
+     "simplices": 27,
+     "units": 608103028782,
+     "lost_units": 0,
+     "error": 1.090549327179328e-24
+    },
+    {
+     "k": 5,
+     "simplices": 87,
+     "units": 522169471252,
+     "lost_units": 0,
+     "error": 2.5716301120620814e-25
+    },
+    {
+     "k": 6,
+     "simplices": 4,
+     "units": 361104131729,
+     "lost_units": 0,
+     "error": 1.1263678303437756e-28
+    },
+    {
+     "k": 7,
+     "simplices": 7,
+     "units": 2781443,
+     "lost_units": 0,
+     "error": 8.922718946294946e-35
+    },
+    {
+     "k": 8,
+     "simplices": 1,
+     "units": 1,
+     "lost_units": 0,
+     "error": 8.761367575662756e-47
+    },
+    {
+     "k": 9,
+     "simplices": 1,
+     "units": 1,
+     "lost_units": 0,
+     "error": 1.590102699599177e-51
+    }
+   ]
+  },
+  {
+   "k": 17,
+   "T": 537000,
+   "pieces": [
+    {
+     "k": 2,
+     "simplices": 3,
+     "units": 25624672401238,
+     "lost_units": 0,
+     "error": 2.826894158423827e-20
+    },
+    {
+     "k": 3,
+     "simplices": 5,
+     "units": 10378364229228,
+     "lost_units": 0,
+     "error": 1.5732403951533417e-21
+    },
+    {
+     "k": 4,
+     "simplices": 30,
+     "units": 1193871614382,
+     "lost_units": 0,
+     "error": 1.2526357566386005e-24
+    },
+    {
+     "k": 5,
+     "simplices": 91,
+     "units": 937501156463,
+     "lost_units": 0,
+     "error": 4.683631680665044e-25
+    },
+    {
+     "k": 6,
+     "simplices": 9,
+     "units": 479978088658,
+     "lost_units": 0,
+     "error": 1.5113801452056152e-28
+    },
+    {
+     "k": 7,
+     "simplices": 13,
+     "units": 8078753010,
+     "lost_units": 0,
+     "error": 1.8381433600836173e-31
+    },
+    {
+     "k": 8,
+     "simplices": 1,
+     "units": 125650,
+     "lost_units": 0,
+     "error": 1.0274673132785309e-37
+    },
+    {
+     "k": 9,
+     "simplices": 1,
+     "units": 12689,
+     "lost_units": 0,
+     "error": 6.676588574873586e-40
+    }
+   ]
+  }
+ ]
+}

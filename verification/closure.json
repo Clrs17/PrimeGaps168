@@ -1,0 +1,43 @@
+{
+  "local_module_count": 1061,
+  "changed_module_count": 15,
+  "changed_modules": [
+    "Target168ExtBFail",
+    "Target168ExtCAxis",
+    "Target168ExtCBounds",
+    "Target168ExtFFibre",
+    "Target168ExtSixthMeanFiber",
+    "Target168ExtSixthMeanGram",
+    "Target168ExtSixthMeanInterface",
+    "Target168ExtSixthMeanProcess",
+    "Target168ExtSixthMeanTrace",
+    "Target168ExtVRowsMoving",
+    "Target168ExtYMain",
+    "Target168SwitchFiveGeometry",
+    "Target168SwitchFiveIntegral",
+    "Target168SwitchSixthAudit",
+    "Target168SwitchStoppingIdentity"
+  ],
+  "comments_removed": 298,
+  "external_imports": [
+    "Mathlib",
+    "Mathlib.Algebra.Order.BigOperators.Group.List",
+    "Mathlib.Algebra.Order.Floor.Defs",
+    "Mathlib.Analysis.Calculus.IteratedDeriv.FaaDiBruno",
+    "Mathlib.Analysis.Distribution.SchwartzSpace.Fourier",
+    "Mathlib.Analysis.Real.Pi.Bounds",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.NumberTheory.ArithmeticFunction.Defs",
+    "Mathlib.NumberTheory.ArithmeticFunction.Moebius",
+    "Mathlib.Tactic",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum"
+  ],
+  "unresolved_imports": [],
+  "entry_points": [
+    "Target168ExtZAssembly",
+    "Target168ExtZAudit",
+    "Target168ExtEUniversal",
+    "Target168ExtMIndex"
+  ]
+}

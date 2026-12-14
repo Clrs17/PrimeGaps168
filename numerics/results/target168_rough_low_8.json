@@ -1,0 +1,77 @@
+{
+  "scope": "Rational one-sided simplex bound for the five low thresholds.\nSee target168_rough_low.md. Standard library only, no floating arithmetic\nin the checked costs. Does not certify the analytic distribution hypotheses.\n",
+  "depth": 8,
+  "sha256": "ab02092820b12a22f1a4698912cd90025509fc2b908983c2eb2020ad84709548",
+  "rows": [
+    {
+      "T": 526000,
+      "a": "8087/20000",
+      "I": "683/2000",
+      "s": "26/125",
+      "gamma": "1/250",
+      "alpha": "9/25",
+      "beta": "183/100",
+      "min_v": "21/26",
+      "four_upper_1e12": 4555693,
+      "five_upper_1e12": 25770875,
+      "R_upper_1e12": 30326568,
+      "b_upper_1e8": 3033
+    },
+    {
+      "T": 527000,
+      "a": "8167/20000",
+      "I": "691/2000",
+      "s": "26/125",
+      "gamma": "1/250",
+      "alpha": "61/100",
+      "beta": "319/100",
+      "min_v": "61/80",
+      "four_upper_1e12": 92604957,
+      "five_upper_1e12": 269913267,
+      "R_upper_1e12": 362518224,
+      "b_upper_1e8": 36239
+    },
+    {
+      "T": 528000,
+      "a": "8247/20000",
+      "I": "699/2000",
+      "s": "26/125",
+      "gamma": "1/250",
+      "alpha": "4/5",
+      "beta": "429/100",
+      "min_v": "713/1040",
+      "four_upper_1e12": 522590776,
+      "five_upper_1e12": 1043444493,
+      "R_upper_1e12": 1566035269,
+      "b_upper_1e8": 156359
+    },
+    {
+      "T": 529000,
+      "a": "20819/50000",
+      "I": "44/125",
+      "s": "26/125",
+      "gamma": "1/250",
+      "alpha": "19/20",
+      "beta": "521/100",
+      "min_v": "1581/2600",
+      "four_upper_1e12": 1752410393,
+      "five_upper_1e12": 2697184982,
+      "R_upper_1e12": 4449595374,
+      "b_upper_1e8": 442989
+    },
+    {
+      "T": 529680,
+      "a": "8393/20000",
+      "I": "73/200",
+      "s": "26/125",
+      "gamma": "1/250",
+      "alpha": "53/50",
+      "beta": "591/100",
+      "min_v": "567/1040",
+      "four_upper_1e12": 3884527101,
+      "five_upper_1e12": 4973984173,
+      "R_upper_1e12": 8858511273,
+      "b_upper_1e8": 878073
+    }
+  ]
+}

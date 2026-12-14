@@ -1,0 +1,654 @@
+{
+ "totals": {
+  "used": 389,
+  "wall": 3626,
+  "pairs": 967,
+  "rejected": 2086,
+  "simplices": 1211
+ },
+ "report": [
+  {
+   "T": 530000,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 5,
+     "wall": 32,
+     "pairs": 8,
+     "rejected": 29,
+     "simplices": 12
+    },
+    {
+     "k": 5,
+     "used": 6,
+     "wall": 70,
+     "pairs": 15,
+     "rejected": 43,
+     "simplices": 20
+    },
+    {
+     "k": 6,
+     "used": 0,
+     "wall": 0,
+     "pairs": 0,
+     "rejected": 4,
+     "simplices": 0
+    }
+   ]
+  },
+  {
+   "T": 530350,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 5,
+     "wall": 32,
+     "pairs": 8,
+     "rejected": 29,
+     "simplices": 12
+    },
+    {
+     "k": 5,
+     "used": 6,
+     "wall": 70,
+     "pairs": 15,
+     "rejected": 43,
+     "simplices": 20
+    },
+    {
+     "k": 6,
+     "used": 0,
+     "wall": 0,
+     "pairs": 0,
+     "rejected": 4,
+     "simplices": 0
+    }
+   ]
+  },
+  {
+   "T": 530700,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 5,
+     "wall": 32,
+     "pairs": 8,
+     "rejected": 29,
+     "simplices": 12
+    },
+    {
+     "k": 5,
+     "used": 6,
+     "wall": 70,
+     "pairs": 15,
+     "rejected": 43,
+     "simplices": 20
+    },
+    {
+     "k": 6,
+     "used": 0,
+     "wall": 0,
+     "pairs": 0,
+     "rejected": 4,
+     "simplices": 0
+    }
+   ]
+  },
+  {
+   "T": 531000,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 5,
+     "wall": 32,
+     "pairs": 8,
+     "rejected": 29,
+     "simplices": 12
+    },
+    {
+     "k": 5,
+     "used": 6,
+     "wall": 70,
+     "pairs": 15,
+     "rejected": 43,
+     "simplices": 20
+    },
+    {
+     "k": 6,
+     "used": 0,
+     "wall": 0,
+     "pairs": 0,
+     "rejected": 4,
+     "simplices": 0
+    }
+   ]
+  },
+  {
+   "T": 531500,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 11,
+     "wall": 80,
+     "pairs": 20,
+     "rejected": 51,
+     "simplices": 30
+    },
+    {
+     "k": 5,
+     "used": 15,
+     "wall": 243,
+     "pairs": 81,
+     "rejected": 94,
+     "simplices": 81
+    },
+    {
+     "k": 6,
+     "used": 0,
+     "wall": 0,
+     "pairs": 0,
+     "rejected": 4,
+     "simplices": 0
+    }
+   ]
+  },
+  {
+   "T": 532000,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 12,
+     "wall": 84,
+     "pairs": 20,
+     "rejected": 62,
+     "simplices": 31
+    },
+    {
+     "k": 5,
+     "used": 17,
+     "wall": 253,
+     "pairs": 81,
+     "rejected": 122,
+     "simplices": 83
+    },
+    {
+     "k": 6,
+     "used": 1,
+     "wall": 6,
+     "pairs": 0,
+     "rejected": 21,
+     "simplices": 1
+    },
+    {
+     "k": 7,
+     "used": 1,
+     "wall": 7,
+     "pairs": 0,
+     "rejected": 23,
+     "simplices": 1
+    }
+   ]
+  },
+  {
+   "T": 532500,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 12,
+     "wall": 84,
+     "pairs": 20,
+     "rejected": 62,
+     "simplices": 31
+    },
+    {
+     "k": 5,
+     "used": 17,
+     "wall": 253,
+     "pairs": 81,
+     "rejected": 122,
+     "simplices": 83
+    },
+    {
+     "k": 6,
+     "used": 1,
+     "wall": 6,
+     "pairs": 0,
+     "rejected": 21,
+     "simplices": 1
+    },
+    {
+     "k": 7,
+     "used": 1,
+     "wall": 7,
+     "pairs": 0,
+     "rejected": 23,
+     "simplices": 1
+    }
+   ]
+  },
+  {
+   "T": 533000,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 12,
+     "wall": 84,
+     "pairs": 20,
+     "rejected": 62,
+     "simplices": 31
+    },
+    {
+     "k": 5,
+     "used": 17,
+     "wall": 253,
+     "pairs": 81,
+     "rejected": 122,
+     "simplices": 83
+    },
+    {
+     "k": 6,
+     "used": 1,
+     "wall": 6,
+     "pairs": 0,
+     "rejected": 21,
+     "simplices": 1
+    },
+    {
+     "k": 7,
+     "used": 1,
+     "wall": 7,
+     "pairs": 0,
+     "rejected": 23,
+     "simplices": 1
+    }
+   ]
+  },
+  {
+   "T": 534000,
+   "rows": [
+    {
+     "k": 2,
+     "used": 4,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 9,
+     "simplices": 4
+    },
+    {
+     "k": 3,
+     "used": 4,
+     "wall": 15,
+     "pairs": 3,
+     "rejected": 15,
+     "simplices": 7
+    },
+    {
+     "k": 4,
+     "used": 12,
+     "wall": 84,
+     "pairs": 20,
+     "rejected": 62,
+     "simplices": 31
+    },
+    {
+     "k": 5,
+     "used": 18,
+     "wall": 265,
+     "pairs": 80,
+     "rejected": 121,
+     "simplices": 85
+    },
+    {
+     "k": 6,
+     "used": 1,
+     "wall": 6,
+     "pairs": 0,
+     "rejected": 21,
+     "simplices": 1
+    },
+    {
+     "k": 7,
+     "used": 1,
+     "wall": 7,
+     "pairs": 0,
+     "rejected": 23,
+     "simplices": 1
+    }
+   ]
+  },
+  {
+   "T": 535000,
+   "rows": [
+    {
+     "k": 2,
+     "used": 3,
+     "wall": 6,
+     "pairs": 0,
+     "rejected": 4,
+     "simplices": 3
+    },
+    {
+     "k": 3,
+     "used": 3,
+     "wall": 11,
+     "pairs": 2,
+     "rejected": 7,
+     "simplices": 5
+    },
+    {
+     "k": 4,
+     "used": 10,
+     "wall": 72,
+     "pairs": 18,
+     "rejected": 16,
+     "simplices": 27
+    },
+    {
+     "k": 5,
+     "used": 15,
+     "wall": 238,
+     "pairs": 86,
+     "rejected": 34,
+     "simplices": 82
+    },
+    {
+     "k": 6,
+     "used": 1,
+     "wall": 6,
+     "pairs": 0,
+     "rejected": 15,
+     "simplices": 1
+    },
+    {
+     "k": 7,
+     "used": 1,
+     "wall": 7,
+     "pairs": 0,
+     "rejected": 16,
+     "simplices": 1
+    },
+    {
+     "k": 8,
+     "used": 0,
+     "wall": 0,
+     "pairs": 0,
+     "rejected": 1,
+     "simplices": 0
+    }
+   ]
+  },
+  {
+   "T": 536000,
+   "rows": [
+    {
+     "k": 2,
+     "used": 3,
+     "wall": 6,
+     "pairs": 0,
+     "rejected": 4,
+     "simplices": 3
+    },
+    {
+     "k": 3,
+     "used": 3,
+     "wall": 11,
+     "pairs": 2,
+     "rejected": 7,
+     "simplices": 5
+    },
+    {
+     "k": 4,
+     "used": 10,
+     "wall": 72,
+     "pairs": 18,
+     "rejected": 16,
+     "simplices": 27
+    },
+    {
+     "k": 5,
+     "used": 17,
+     "wall": 257,
+     "pairs": 89,
+     "rejected": 42,
+     "simplices": 87
+    },
+    {
+     "k": 6,
+     "used": 4,
+     "wall": 24,
+     "pairs": 0,
+     "rejected": 48,
+     "simplices": 4
+    },
+    {
+     "k": 7,
+     "used": 3,
+     "wall": 41,
+     "pairs": 4,
+     "rejected": 42,
+     "simplices": 7
+    },
+    {
+     "k": 8,
+     "used": 1,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 16,
+     "simplices": 1
+    },
+    {
+     "k": 9,
+     "used": 1,
+     "wall": 9,
+     "pairs": 0,
+     "rejected": 18,
+     "simplices": 1
+    }
+   ]
+  },
+  {
+   "T": 537000,
+   "rows": [
+    {
+     "k": 2,
+     "used": 3,
+     "wall": 6,
+     "pairs": 0,
+     "rejected": 4,
+     "simplices": 3
+    },
+    {
+     "k": 3,
+     "used": 3,
+     "wall": 11,
+     "pairs": 2,
+     "rejected": 7,
+     "simplices": 5
+    },
+    {
+     "k": 4,
+     "used": 11,
+     "wall": 80,
+     "pairs": 20,
+     "rejected": 19,
+     "simplices": 30
+    },
+    {
+     "k": 5,
+     "used": 19,
+     "wall": 275,
+     "pairs": 90,
+     "rejected": 55,
+     "simplices": 91
+    },
+    {
+     "k": 6,
+     "used": 5,
+     "wall": 46,
+     "pairs": 4,
+     "rejected": 53,
+     "simplices": 9
+    },
+    {
+     "k": 7,
+     "used": 4,
+     "wall": 73,
+     "pairs": 9,
+     "rejected": 48,
+     "simplices": 13
+    },
+    {
+     "k": 8,
+     "used": 1,
+     "wall": 8,
+     "pairs": 0,
+     "rejected": 16,
+     "simplices": 1
+    },
+    {
+     "k": 9,
+     "used": 1,
+     "wall": 9,
+     "pairs": 0,
+     "rejected": 18,
+     "simplices": 1
+    }
+   ]
+  }
+ ],
+ "sha256": {
+  "target168_gateaudit_high_closed.py": "65f17d2ec12fcb68459c13236eb970448d230714226b304c86e9bab14ee7283a",
+  "target168_gateaudit_high_closed_duals.json": "03fc62094a7b844bfcbeeb689095fa49b75737b49e05cdada3e6afc7dd448e37",
+  "target168_rough_high.py": "3d79a74150526893d1e411996d39b153fb3707d1064cdfcf293d68d43107dcc5",
+  "target168_rough_chamber.py": "0b1d0694d3949fe23d47365d553bcc07b9991b1ddb320c3c0c86c9ee5c26c643",
+  "target168_wide_classes.json": "9748c8c0d342fe82df6fa362c3e6aa64c795e13d0ae7531018d41f8fa33ad821"
+ }
+}

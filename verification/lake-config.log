@@ -1,0 +1,2 @@
+lake --dir=. check-build: exit 0
+Configuration-only check; no modules were built and no .lake directory was created.

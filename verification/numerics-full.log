@@ -1,0 +1,17 @@
+Verified 72 high entries. External list: 60 cells, 54 nonzero, 6 zero.
+1166 parents, 344 chambers, 1993 rejected branches. SHA256 cells.tsv b2f060303e3ca1fd26f21cff2e7621e2011710e9a7ae301e3effed647d77ba90
+Rational upper bound and independent fan passed for k = 6
+Rational upper bound and independent fan passed for k = 7
+Rational upper bound and independent fan passed for k = 8
+Rational upper bound and independent fan passed for k = 9
+Rational upper bound and independent fan passed for k = 10
+Rational upper bound and independent fan passed for k = 11
+Rational upper bound and independent fan passed for k = 12
+Rational upper bound and independent fan passed for k = 13
+Rational upper bound and independent fan passed for k = 14
+Rational upper bound and independent fan passed for k = 15
+Rational upper bound and independent fan passed for k = 16
+Rational upper bound and independent fan passed for k = 17
+Closed facets and excluded-branch duals passed.
+Fixed point tree passed at scale 10^18. All 1211 simplex prices verified.
+Mode full elapsed seconds 16.55

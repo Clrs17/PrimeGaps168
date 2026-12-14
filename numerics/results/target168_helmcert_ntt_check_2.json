@@ -1,0 +1,17 @@
+{
+ "description": "Independent flint residue test for target168_helmcert_smalltail.md \u00a713.\nRebuild C and e by integer polynomials. Check the three raw signed\nintegers against an extra 61-bit modulus by univariate nmod_poly.\nCheck the primitive root, range and reconstruction conditions on the\nstored 440 groups without any dependence on primality.\n",
+ "script": "9a15e025ee042201e4dd000a492c8fe76ff65b6cb3601152a2fa5d9b286e032d",
+ "index": 2,
+ "source": "33bdf7e46cd38ab787febed401a1cbd41706828af52b85a8ca7e62439af962d3",
+ "extra_modulus": 2305843009213693951,
+ "fresh_residues": [
+  1940189183421789917,
+  1886180720610141093,
+  768058999016356451
+ ],
+ "ceil_1e24": [
+  2778399034096970587,
+  600083434028268552,
+  7524461755707269067
+ ]
+}

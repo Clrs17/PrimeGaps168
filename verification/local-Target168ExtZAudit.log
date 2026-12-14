@@ -1,0 +1,140 @@
+theorem PrimeGap37.RoughCost.conditional_values : RoughChoice.Distribution RoughChoice.root →
+  GateAuditSpectrum.ItemPrice →
+    RoughCost.dWord ≤ RoughCost.readD →
+      RoughCost.readN ≤ RoughCost.nWord →
+        (∀ (p : Helmert.SmallTail.Row), Helmert.SmallGram.rawI p = Helmert.SmallGram.readoutI p) →
+          (∀ (p : Helmert.SmallTail.Row), Helmert.SmallGram.rawJ p = Helmert.SmallGram.readoutJ p) →
+            (∀ (p : Helmert.SmallTail.Row), Helmert.SmallGram.rawK p = Helmert.SmallGram.readoutK p) →
+              RoughChoice.fail ≤ RoughBook.tinyMass →
+                liminf (fun n => ↑(Nat.nth Nat.Prime (n + 1)) - ↑(Nat.nth Nat.Prime n)) atTop ≤ 168 :=
+fun hr hs hd hn hi hj hk hf =>
+  And.casesOn (RoughCost.both_values hd hn) fun hD hN =>
+    have ht :=
+      Helmert.SmallGram.transfer_integer hD fun p => Helmert.SmallGram.integer_from_values p (hi p) (hj p) (hk p);
+    RoughChoice.conditional_gap hr (GateAuditSpectrum.scalar_from_items hs) ht hN hD hf
+'PrimeGap37.RoughCost.conditional_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[defeq] theorem PrimeGap37.PreFRO.yInput_eq : ExtY.YInput = ExtR.YInput :=
+rfl
+'PrimeGap37.PreFRO.yInput_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem PrimeGap37.PreKN.sameContraction : ∀ (r : Fin 3), ExtK.T (ExtK.U r) = ExtL.T r :=
+fun r =>
+  id
+    (id
+      (sum_congr rfl fun y x =>
+        id
+          (sum_congr rfl fun l x =>
+            sum_congr rfl fun t x =>
+              Eq.mpr
+                (id
+                  (congrArg
+                    (fun _a =>
+                      RoughWitness.weight l y * RoughWitness.weight t y * _a.coeff y =
+                        RoughWitness.weight l y * RoughWitness.weight t y * (ExtL.G r l t).coeff y)
+                    (PreKN.sameGram r l t)))
+                (Eq.refl (RoughWitness.weight l y * RoughWitness.weight t y * (ExtL.G r l t).coeff y)))))
+'PrimeGap37.PreKN.sameContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem PrimeGap37.ExtVH.unitMean_refuted : ∀ {ε C Bw : ℝ}, 0 < Bw → ¬ExtV.UnitMean 1 ε C Bw :=
+fun {ε C Bw} hBw => ExtH.not_unitMean hBw
+'PrimeGap37.ExtVH.unitMean_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtVH.unit_mean_at_q_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PrimeGap37.ExtR5.DeligneKatzRankFour : ℕ → Prop :=
+fun p₀ =>
+  ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+    p₀ ≤ p → ∀ (ψ : AddChar (ZMod p) ℂ), ψ ≠ 1 → ∀ (c : ZMod p), c ≠ 0 → ‖ExtR5.kl4 p ψ c‖ ≤ 4
+def PrimeGap37.PreFlat.WeilTwo : Prop :=
+∀ (p : ℕ), Nat.Prime p → ∀ (z : ZMod p), ‖PreFlat.uncorrected p z‖ ≤ 2
+def PrimeGap37.PreFlat.FKM : ℝ → Prop :=
+fun B =>
+  ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (a b r s m n : ZMod p),
+    a ≠ 0 →
+      b ≠ 0 →
+        a * s ≠ b * r →
+          m ≠ 0 →
+            n ≠ 0 →
+              n ≠ m →
+                ‖∑ k,
+                      PreFlat.squareLocal (PreFlat.uncorrected p ((r + a * k) / m))
+                        (PreFlat.uncorrected p ((s + b * k) / m)) (PreFlat.uncorrected p ((r + a * k) / n))
+                        (PreFlat.uncorrected p ((s + b * k) / n))‖ ≤
+                  B * √↑p
+structure PrimeGap37.PreDiv.Removed (ρ : PreDiv.Triple → ℂ) : Prop
+number of parameters: 1
+fields:
+  PrimeGap37.PreDiv.Removed.size : ∀ (t : PreDiv.Triple), ‖ρ t‖ ≤ ↑(PreDiv.A t) / ↑(PreDiv.b t) ^ 2
+  PrimeGap37.PreDiv.Removed.local_value : ∀ (q : ℕ+) (h : PreTV.Fourier) (t : PreDiv.Triple),
+      Squarefree ↑q →
+        PreTV.part (↑q) h.h₁.natAbs = ↑t.1 →
+          PreTV.part (↑q) h.h₂.natAbs = ↑t.2.1 →
+            PreTV.part (↑q) h.h₃.natAbs = ↑t.2.2 →
+              ∀ (a : ℕ) (m : ℕ+) (ha : a.Coprime ↑q) (hm : (↑m).Coprime ↑q),
+                RoughInitial.complete ZMod.stdAddChar (ZMod.unitOfCoprime a ha / ZMod.unitOfCoprime (↑m) hm) ↑h.h₁ ↑h.h₂
+                    ↑h.h₃ =
+                  ↑↑q * ρ t * PreSecond.kl t a (↑q / PreDiv.b t) (↑m) (PreDiv.ell t h)
+constructor:
+  PrimeGap37.PreDiv.Removed.mk {ρ : PreDiv.Triple → ℂ}
+    (size : ∀ (t : PreDiv.Triple), ‖ρ t‖ ≤ ↑(PreDiv.A t) / ↑(PreDiv.b t) ^ 2)
+    (local_value :
+      ∀ (q : ℕ+) (h : PreTV.Fourier) (t : PreDiv.Triple),
+        Squarefree ↑q →
+          PreTV.part (↑q) h.h₁.natAbs = ↑t.1 →
+            PreTV.part (↑q) h.h₂.natAbs = ↑t.2.1 →
+              PreTV.part (↑q) h.h₃.natAbs = ↑t.2.2 →
+                ∀ (a : ℕ) (m : ℕ+) (ha : a.Coprime ↑q) (hm : (↑m).Coprime ↑q),
+                  RoughInitial.complete ZMod.stdAddChar (ZMod.unitOfCoprime a ha / ZMod.unitOfCoprime (↑m) hm) ↑h.h₁
+                      ↑h.h₂ ↑h.h₃ =
+                    ↑↑q * ρ t * PreSecond.kl t a (↑q / PreDiv.b t) (↑m) (PreDiv.ell t h)) :
+    PreDiv.Removed ρ
+def PrimeGap37.PreSecond.CRT : PreDiv.Triple → ℕ → Prop :=
+fun t a =>
+  ∀ (v : ℕ) (r p : ℕ × ℕ),
+    (PreCenter.reduce r).1.Coprime (PreCenter.reduce r).2 →
+      ∀
+        (h :
+          PreCenter.InZero (a * PreDiv.P t) (PreDiv.b t) (PreCenter.reduce r).1 (PreCenter.reduce r).2
+            (v * PreCenter.common r) p.1 p.2)
+        (c : ℤ), PreSecond.dft (PreSecond.C v r) (PreSecond.G t a v r p) c = PreSecond.rawFourier t a v r p c
+def PrimeGap37.PreUX.sy_physical : ℕ → Prop :=
+fun x => ∀ (M : ℝ), 1 ≤ M → M ≤ ↑x → ∀ (N : ℕ), PreShared.SYPrimitive (↑x) 2 2 M (PreDiv.litLoss x) N
+def PrimeGap37.PreUX.sy_divisor : ℕ → Prop :=
+fun x =>
+  ∀ (M : ℝ), 1 ≤ M → M ≤ ↑x → ∀ (d : ℕ), 0 < d → d ≤ x → PreRegular.SY828 (Icc 1 ⌊2 * M⌋₊) M (↑d) (PreDiv.litLoss x)
+def PrimeGap37.PreKN.highCells : Finset (ℕ × ℕ) :=
+{p ∈ Icc 6 17 ×ˢ Icc 1 7 | ¬(p.2 = 5 ∧ p.1 < 11 ∨ p.2 = 6 ∧ p.1 < 15 ∨ p.2 = 7 ∧ p.1 < 16)}
+def PrimeGap37.PreKN.HighIntegrals : Prop :=
+∀ p ∈ PreKN.highCells,
+  GateAuditSpectrum.value (p.2 + 1) (GateAuditCenter.Test.inner p.1 p.1) ≤ ↑(GateAuditSpectrum.rate p.1 p.2) / 10 ^ 14
+'PrimeGap37.PreX.uniform39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.PreX.y_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.PreFRO.fInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.PreFRO.yInput_to_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtR.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.PreKN.itemPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.PreKN.fail_le_tinyMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtI.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtJ.all_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtZ.distribution_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtZ.margin_values_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtZ.gap168' depends on axioms: [propext, Classical.choice, Quot.sound]
+distribution_root : ExtR5.DeligneKatzRankFour 19 →
+  ∀ {K : ℝ},
+    0 ≤ K →
+      PreFlat.WeilTwo →
+        PreFlat.FKM K →
+          ∀ {ρ : PreDiv.Triple → ℂ},
+            PreDiv.Removed ρ →
+              (∀ (t : PreDiv.Triple) (a : ℕ), PreSecond.CRT t a) →
+                (∀ᶠ (x : ℕ) in atTop, PreUX.sy_physical x) →
+                  (∀ᶠ (x : ℕ) in atTop, PreUX.sy_divisor x) → RoughChoice.Distribution RoughChoice.root
+margin_values_actual : PreKN.HighIntegrals → RoughChoice.unit * RoughChoice.reserve ≤ RoughChoice.margin
+gap168 : ExtR5.DeligneKatzRankFour 19 →
+  ∀ {K : ℝ},
+    0 ≤ K →
+      PreFlat.WeilTwo →
+        PreFlat.FKM K →
+          ∀ {ρ : PreDiv.Triple → ℂ},
+            PreDiv.Removed ρ →
+              (∀ (t : PreDiv.Triple) (a : ℕ), PreSecond.CRT t a) →
+                (∀ᶠ (x : ℕ) in atTop, PreUX.sy_physical x) →
+                  (∀ᶠ (x : ℕ) in atTop, PreUX.sy_divisor x) →
+                    PreKN.HighIntegrals →
+                      liminf (fun n => ↑(Nat.nth Nat.Prime (n + 1)) - ↑(Nat.nth Nat.Prime n)) atTop ≤ 168

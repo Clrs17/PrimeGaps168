@@ -1,0 +1,17 @@
+{
+  "B": 84,
+  "Cword_sha256": "a521685655b0f0831dc8a1b9bf77ef8cabfa2b98df825db21f93b8ddf70f5e24",
+  "IJword_sha256": "5cf95bdf8c439f9151eb8b41ce7528e8fc110e3a552a011869caabfbda4e8f89",
+  "Jword_sha256": "e34580b96243aba3a39ef03c9e22748f81fcc4dcd9bfa09bc441708c9ade927c",
+  "Kword_sha256": "dba27f4d3ecf5088107316ea069c3b4fda7c8453f46255c5a1bd9d6e31781dd3",
+  "W": 43,
+  "direct_C_sha256": "205ec1ff6aaadf103ba2c0190f3ffb7d4de9eb234b6ae5bd7b0548af4e03275d",
+  "direct_Zq_sha256": "8bf54280310d467326acccc9a609af6928bdc78e759961d031e78149b3eeead0",
+  "group_width": 88704,
+  "input_sha256": "5b2db23164a16ce86438f6c53c9f7be54590bbbf54ca98bf93054b02d8797946",
+  "marks_sha256": "063a31f89c6b93e7eaa86482f9449c5ebf0306e979aa9bdcf90773ccd6b7ce1c",
+  "program_sha256": "7a3b52845b80175871f478c988ee48d781693ed9ccb7f96f54543df8140ee225",
+  "proof": "target168_helmcert_smalltail.md sections 14.6\u20138",
+  "row": 3,
+  "totalOrders_sha256": "7355dea2685a7e56b8008c5200e2171ee3fb947c31eee24534ec304e1c9d4a2e"
+}

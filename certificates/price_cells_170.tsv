@@ -1,0 +1,171 @@
+category	k	j	N	dim	rate_1e14	provider	certificate	parents	chambers	rejected
+Lean50	1	0	2	1	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	1	3	2	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	2	4	3	455569300	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	3	5	4	2577087500	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	4	6	5	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	5	7	6	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	6	8	7	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	7	9	8	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	8	10	9	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	1	9	11	10	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	0	2	1	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	1	3	2	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	2	4	3	9260495700	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	3	5	4	26991326700	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	4	6	5	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	5	7	6	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	6	8	7	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	7	9	8	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	8	10	9	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	2	9	11	10	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	0	2	1	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	1	3	2	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	2	4	3	52259077600	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	3	5	4	104344449300	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	4	6	5	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	5	7	6	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	6	8	7	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	7	9	8	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	8	10	9	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	3	9	11	10	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	0	2	1	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	1	3	2	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	2	4	3	175241039300	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	3	5	4	269718498200	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	4	6	5	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	5	7	6	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	6	8	7	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	7	9	8	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	8	10	9	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	4	9	11	10	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	0	2	1	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	1	3	2	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	2	4	3	388452710100	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	3	5	4	497398417300	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	4	6	5	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	5	7	6	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	6	8	7	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	7	9	8	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	8	10	9	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean50	5	9	11	10	0	ExtN.price_low	numerics/results/target168_gateaudit_low_tree.json			
+Lean12_pair	6	0	2	1	4275730988463	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	6	1	3	2	5242904297000	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	6	2	4	3	231834774282	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	12	5	29
+High54_nonzero	6	3	5	4	529094075617	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	20	6	43
+High60_zero	6	4	6	5	0	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	0	0	4
+Lean24_missing	6	5	7	6	0	ExtN.price_j5	kernel:too_many			
+Lean24_missing	6	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	6	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	6	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	6	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	7	0	2	1	5090902388854	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	7	1	3	2	5596059516938	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	7	2	4	3	274193647958	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	12	5	29
+High54_nonzero	7	3	5	4	626827920479	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	20	6	43
+High60_zero	7	4	6	5	0	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	0	0	4
+Lean24_missing	7	5	7	6	0	ExtN.price_j5	kernel:too_many			
+Lean24_missing	7	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	7	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	7	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	7	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	8	0	2	1	5892449637316	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	8	1	3	2	6037070331245	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	8	2	4	3	330883776187	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	12	5	29
+High54_nonzero	8	3	5	4	724230419775	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	20	6	43
+High60_zero	8	4	6	5	0	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	0	0	4
+Lean24_missing	8	5	7	6	0	ExtN.price_j5	kernel:too_many			
+Lean24_missing	8	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	8	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	8	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	8	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	9	0	2	1	6637475877802	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	9	1	3	2	6393338192789	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	9	2	4	3	383405127989	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	12	5	29
+High54_nonzero	9	3	5	4	812793877240	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	20	6	43
+High60_zero	9	4	6	5	0	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	0	0	4
+Lean24_missing	9	5	7	6	0	ExtN.price_j5	kernel:too_many			
+Lean24_missing	9	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	9	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	9	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	9	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	10	0	2	1	7865630972930	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	10	1	3	2	6944926066834	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	10	2	4	3	496067956217	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	30	11	51
+High54_nonzero	10	3	5	4	942011941454	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	81	15	94
+High60_zero	10	4	6	5	0	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	0	0	4
+Lean24_missing	10	5	7	6	0	ExtN.price_j5	kernel:too_many			
+Lean24_missing	10	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	10	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	10	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	10	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	11	0	2	1	9148731497603	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	11	1	3	2	7380615188012	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	11	2	4	3	785757418865	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	31	12	62
+High54_nonzero	11	3	5	4	919814553771	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	83	17	122
+High54_nonzero	11	4	6	5	22	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	21
+High54_nonzero	11	5	7	6	1	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	23
+Lean24_missing	11	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	11	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	11	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	11	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	12	0	2	1	10465417467461	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	12	1	3	2	7832149965860	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	12	2	4	3	1154398588860	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	31	12	62
+High54_nonzero	12	3	5	4	850830762201	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	83	17	122
+High54_nonzero	12	4	6	5	686815151	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	21
+High54_nonzero	12	5	7	6	578124	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	23
+Lean24_missing	12	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	12	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	12	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	12	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	13	0	2	1	12425446980373	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	13	1	3	2	8401666952598	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	13	2	4	3	1353796392043	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	31	12	62
+High54_nonzero	13	3	5	4	893730859146	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	83	17	122
+High54_nonzero	13	4	6	5	11952709479	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	21
+High54_nonzero	13	5	7	6	20181806	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	23
+Lean24_missing	13	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	13	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	13	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	13	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	14	0	2	1	16530346430686	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	4		
+High54_nonzero	14	1	3	2	9391141463262	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	4	15
+High54_nonzero	14	2	4	3	939515981190	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	31	12	62
+High54_nonzero	14	3	5	4	1159876893685	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	85	18	121
+High54_nonzero	14	4	6	5	98641819233	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	21
+High54_nonzero	14	5	7	6	395701476	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	23
+Lean24_missing	14	6	8	7	0	ExtN.price_j6	kernel:too_many			
+Lean24_missing	14	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	14	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	14	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	15	0	2	1	21106198104365	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	3		
+High54_nonzero	15	1	3	2	10336439134942	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	5	3	7
+High54_nonzero	15	2	4	3	475146819913	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	27	10	16
+High54_nonzero	15	3	5	4	258057366291	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	82	15	34
+High54_nonzero	15	4	6	5	172433648400	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	15
+High54_nonzero	15	5	7	6	415205631	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	16
+High60_zero	15	6	8	7	0	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	0	0	1
+Lean24_missing	15	7	9	8	0	ExtN.price_j7	kernel:too_many			
+Lean24_N10	15	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	15	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	16	0	2	1	23238836400522	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	3		
+High54_nonzero	16	1	3	2	10433577514655	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	5	3	7
+High54_nonzero	16	2	4	3	608103028782	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	27	10	16
+High54_nonzero	16	3	5	4	522169471252	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	87	17	42
+High54_nonzero	16	4	6	5	361104131729	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	4	4	48
+High54_nonzero	16	5	7	6	2781443	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	7	3	42
+High54_nonzero	16	6	8	7	1	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	16
+High54_nonzero	16	7	9	8	1	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	18
+Lean24_N10	16	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	16	9	11	10	0	ExtN.price_ten	kernel:no_ten			
+Lean12_pair	17	0	2	1	25624672401238	ExtN.price_pair	numerics/results/target168_gateaudit_high_tree.json	3		
+High54_nonzero	17	1	3	2	10378364229228	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	5	3	7
+High54_nonzero	17	2	4	3	1193871614382	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	30	11	19
+High54_nonzero	17	3	5	4	937501156463	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	91	19	55
+High54_nonzero	17	4	6	5	479978088658	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	9	5	53
+High54_nonzero	17	5	7	6	8078753010	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	13	4	48
+High54_nonzero	17	6	8	7	125650	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	16
+High54_nonzero	17	7	9	8	12689	PreKN.HighIntegrals	numerics/parent_data + Target168ExtEUniversal + Target168ExtMIndex	1	1	18
+Lean24_N10	17	8	10	9	0	ExtN.price_ten	kernel:no_ten			
+Lean24_N10	17	9	11	10	0	ExtN.price_ten	kernel:no_ten			

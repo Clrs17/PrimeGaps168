@@ -1,0 +1,92 @@
+PreX.uniform39 : ExtR5.DeligneKatzRankFour 19 →
+  ∀ {K : ℝ},
+    0 ≤ K →
+      PreFlat.WeilTwo →
+        PreFlat.FKM K →
+          ∀ {ρ : Triple → ℂ},
+            Removed ρ →
+              (∀ (t : Triple) (a : ℕ), CRT t a) →
+                (∀ᶠ (x : ℕ) in atTop, sy_physical x) →
+                  (∀ᶠ (x : ℕ) in atTop, sy_divisor x) →
+                    ∀ (T : Test) (i : Owner) (j k : ℕ), ExtY.Legal T j k → ExtY.Uniform39 T i j k
+PreX.y_input : ExtR5.DeligneKatzRankFour 19 →
+  ∀ {K : ℝ},
+    0 ≤ K →
+      PreFlat.WeilTwo →
+        PreFlat.FKM K →
+          ∀ {ρ : Triple → ℂ},
+            Removed ρ →
+              (∀ (t : Triple) (a : ℕ), CRT t a) →
+                (∀ᶠ (x : ℕ) in atTop, sy_physical x) → (∀ᶠ (x : ℕ) in atTop, sy_divisor x) → ExtY.YInput
+PreFRO.fInput : ExtR.FInput
+PreFRO.yInput_to_R : ExtY.YInput → ExtR.YInput
+ExtR.distribution : ExtR.FInput → ExtR.YInput → RoughChoice.Distribution root
+PreKN.itemPrice : PreKN.HighIntegrals → GateAuditSpectrum.ItemPrice
+PreKN.fail_le_tinyMass : fail ≤ RoughBook.tinyMass
+PreKN.sameContraction : ∀ (r : Fin 3), ExtK.T (ExtK.U r) = ExtL.T r
+ExtI.hd : RoughCost.dWord ≤ RoughCost.readD
+ExtI.hn : RoughCost.readN ≤ RoughCost.nWord
+ExtJ.rawI_all : ∀ (p : SmallTail.Row), SmallGram.rawI p = SmallGram.readoutI p
+ExtJ.rawJ_all : ∀ (p : SmallTail.Row), SmallGram.rawJ p = SmallGram.readoutJ p
+ExtJ.rawK_all : ∀ (p : SmallTail.Row), SmallGram.rawK p = SmallGram.readoutK p
+@ExtVH.unit_mean_at_q_holds : ∀ {x ε Bw : ℝ},
+  0 < x →
+    ∀ (q : ℕ) [inst : NeZero q],
+      Squarefree q →
+        ∀ (χ : AddChar (ZMod q) ℂ),
+          Function.Injective ⇑χ →
+            ∀ (ψ₁ ψ₂ ψ₃ : ℝ → ℂ) {Q N₁ N₂ N₃ : ℝ},
+              0 < Q →
+                Q ≤ ↑q →
+                  0 < N₁ →
+                    0 < N₂ →
+                      0 < N₃ →
+                        (∀ (t : ℝ), ‖ψ₁ t‖ ≤ Bw) →
+                          (∀ (t : ℝ), ‖ψ₂ t‖ ≤ Bw) →
+                            (∀ (t : ℝ), ‖ψ₃ t‖ ≤ Bw) →
+                              ExtV.unitAverage q χ ψ₁ ψ₂ ψ₃ N₁ N₂ N₃ (x ^ (ε / 2) * Q / N₁) (x ^ (ε / 2) * Q / N₂)
+                                  (x ^ (ε / 2) * Q / N₃) (N₁ * N₂ * N₃) ≤
+                                8 * ↑(#q.divisors) ^ 3 * Bw ^ 3 * x ^ (3 * ε / 2) / ↑q.totient
+RoughCost.conditional_values : RoughChoice.Distribution root →
+  GateAuditSpectrum.ItemPrice →
+    RoughCost.dWord ≤ RoughCost.readD →
+      RoughCost.readN ≤ RoughCost.nWord →
+        (∀ (p : SmallTail.Row), SmallGram.rawI p = SmallGram.readoutI p) →
+          (∀ (p : SmallTail.Row), SmallGram.rawJ p = SmallGram.readoutJ p) →
+            (∀ (p : SmallTail.Row), SmallGram.rawK p = SmallGram.readoutK p) →
+              fail ≤ RoughBook.tinyMass →
+                liminf (fun n => ↑(Nat.nth Nat.Prime (n + 1)) - ↑(Nat.nth Nat.Prime n)) atTop ≤ 168
+'PrimeGap37.ExtZ.distribution_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtZ.margin_values_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGap37.ExtZ.gap168' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem PrimeGap37.ExtZ.distribution_root : ExtR5.DeligneKatzRankFour 19 →
+  ∀ {K : ℝ},
+    0 ≤ K →
+      PreFlat.WeilTwo →
+        PreFlat.FKM K →
+          ∀ {ρ : Triple → ℂ},
+            Removed ρ →
+              (∀ (t : Triple) (a : ℕ), CRT t a) →
+                (∀ᶠ (x : ℕ) in atTop, sy_physical x) →
+                  (∀ᶠ (x : ℕ) in atTop, sy_divisor x) → RoughChoice.Distribution root :=
+fun hDK {K} hK hw hf {ρ} hρ hcrt hp hd =>
+  ExtR.distribution PreFRO.fInput (PreFRO.yInput_to_R (PreX.y_input hDK hK hw hf hρ hcrt hp hd))
+theorem PrimeGap37.ExtZ.margin_values_actual : PreKN.HighIntegrals → unit * reserve ≤ margin :=
+fun hi =>
+  RoughCost.margin_values (PreKN.itemPrice hi) ExtI.hd ExtI.hn ExtJ.rawI_all ExtJ.rawJ_all ExtJ.rawK_all
+    PreKN.fail_le_tinyMass
+theorem PrimeGap37.ExtZ.gap168 : ExtR5.DeligneKatzRankFour 19 →
+  ∀ {K : ℝ},
+    0 ≤ K →
+      PreFlat.WeilTwo →
+        PreFlat.FKM K →
+          ∀ {ρ : Triple → ℂ},
+            Removed ρ →
+              (∀ (t : Triple) (a : ℕ), CRT t a) →
+                (∀ᶠ (x : ℕ) in atTop, sy_physical x) →
+                  (∀ᶠ (x : ℕ) in atTop, sy_divisor x) →
+                    PreKN.HighIntegrals →
+                      liminf (fun n => ↑(Nat.nth Nat.Prime (n + 1)) - ↑(Nat.nth Nat.Prime n)) atTop ≤ 168 :=
+fun hDK {K} hK hw hf {ρ} hρ hcrt hp hd hi =>
+  RoughCost.conditional_values (distribution_root hDK hK hw hf hρ hcrt hp hd) (PreKN.itemPrice hi) ExtI.hd ExtI.hn
+    ExtJ.rawI_all ExtJ.rawJ_all ExtJ.rawK_all PreKN.fail_le_tinyMass

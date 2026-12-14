@@ -1,0 +1,17 @@
+.lake/
+build/
+verification/build/
+*.olean
+*.ilean
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+__pycache__/
+*.pyc
+logs/
+.tools/
+numerics/runtime/
+numerics/replayed/
+prime-gaps-168-upload.zip

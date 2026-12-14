@@ -1,0 +1,47 @@
+{
+ "scope": "Arb certificate for each large-fragment cut of the same F3 mother.\nSee target168_rough_tail.md. All row/label indices are actual upper covers.\nKronecker substitution is injective on the needed monomials, no cyclic padding.\n",
+ "precision": 104,
+ "version": "0.9.0",
+ "b": 33000,
+ "T": 191900,
+ "block": 29,
+ "M": 8,
+ "B": 59,
+ "W": 34,
+ "unit": 1000000000000,
+ "den": [
+  11010847,
+  11010848
+ ],
+ "inner": [
+  3066721,
+  3066722
+ ],
+ "marked": [
+  19812908,
+  19812909
+ ],
+ "neg": [
+  8088232,
+  8088233
+ ],
+ "bias": [
+  83552505,
+  83552506
+ ],
+ "negative_square": [
+  1424,
+  1425
+ ],
+ "charge": [
+  86620651,
+  86620652
+ ],
+ "deps": {
+  "target168_rough_tail.py": "56d84a5a1dd3aed30893cb112050fe53911c2ecc8190e6b1ab41fe28cffcd5f4",
+  "target168_rough_base.py": "5369d9f5685ec91ae39a6f83d5a06630ce7bfd47a32ca94d5d2f45c5677f498e",
+  "target168_rough_witness_2.json": "238994f35bae9c1eafb4a3d1ec041b7515af8ead32f2bc5c60ec559a17cdeb87",
+  "target168_rough_low_8.json": "877017a07910e5a9756d4b018e8717fec3eb0a0ce075f21fb10217eb08674de4",
+  "target168_rough_high_6.json": "7b7505ffa5f72dd848b01962372a56f763d9a523b9f403d9136948b8dbbfe9bd"
+ }
+}

@@ -1,0 +1,5 @@
+Lean closure: 1061 modules, four roots, no unresolved imports or unused files.
+Source hashes, code projections, and forbidden-proof-token scans passed.
+Build configuration: Lean 4.35.0 and nine fixed git revisions are pinned.
+Certificates: 35 core receipts, 54 parent-tree receipts, 12 gate-readout records, and 170 indexed cells present.
+Static release checks passed.
