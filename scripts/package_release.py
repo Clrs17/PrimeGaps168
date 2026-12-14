@@ -11,6 +11,8 @@ ARCHIVE = ROOT / "prime-gaps-168-upload.zip"
 
 
 def generated(relative):
+    if relative.parts[0] == "external_inputs":
+        return False
     parts = relative.parts
     return (parts[0] in {".git", ".lake", "build", "logs", ".tools", "__pycache__"}
             or relative.name in {"SHA256SUMS.txt", "prime-gaps-168-upload.zip"}
