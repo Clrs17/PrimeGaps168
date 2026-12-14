@@ -30,7 +30,7 @@ The three public results print exactly `[propext, Classical.choice, Quot.sound]`
 - nine pinned dependency revisions;
 - 35 core receipts, 54 parent-tree files, 12 upper-gate readout records, and the complete 170-cell index.
 
-`SOURCE_MANIFEST.tsv` identifies every source and release hash. Fifteen modules had 298 Chinese comments removed; the other modules were byte-preserved. `numerics/PROVENANCE.tsv` distinguishes byte-preserved receipts from release-relative script adaptations and newly generated release drivers.
+`SOURCE_MANIFEST.tsv` identifies the source and release hash of every Lean module. Fifteen modules had 298 Chinese comments removed. `Target168ExtTS` additionally restores the original `SSelection` variable scope, and `Target168ExtO` restores the `Hits` binder; these scope repairs do not change the theorem statements, proof bodies, or numerical literals. The other modules were byte-preserved. `numerics/PROVENANCE.tsv` distinguishes byte-preserved receipts from release-relative script adaptations and newly generated release drivers.
 
 ## Certificate replay
 
@@ -49,6 +49,8 @@ The three public results print exactly `[propext, Classical.choice, Quot.sound]`
 
 `verification/core-generators.log` records a successful python-flint 0.9.0 run of the mass, integer, and packed generators without `--write`, including exact erasure, D/N, three raw lower-gate values, and all cap comparisons.
 
-## Standalone build boundary
+## Project build and external inputs
 
-No local full rebuild of the 1061 modules or Mathlib was performed. The standalone server build from the uploaded fixed commit has **not run**, and no server final-test result is claimed. `scripts/reproduce.py` is the intended server entry point; it retrieves only the pinned dependencies and builds from the uploaded source and certificates.
+The `ProjectFix` server run used Lean 4.35.0 and the nine fixed dependency revisions. `python -B scripts/reproduce.py` exited 0 after completing 10105 jobs. Direct Assembly and Audit compilations both exited 0. The three public results print exactly `[propext, Classical.choice, Quot.sound]`; the seven analytic parameters and the 60 fixed integral premises remain explicit theorem parameters.
+
+The external 186 projection was verified on the local machine before packaging. Its projection source SHA-256 is `2cc360d8690166a064a59bb4335db4896e0fb42b4c580b86c7a643a0b02255e1`, its artifact SHA-256 is `44cd6692f9c7b921e75fb04f2d30c1e2d158cc8d47d1b768bea47b3495c8ef8a`, and the canonical source SHA-256 is `9836dda15d39e2bbc7168e9f7f4247d0c0702767791af5fcac9233155c31b078`. The unchanged Opening cache is a separate input with source SHA-256 `30f8ebd0f4887b02fd4327a33490903ceb7fe9cb922b23f1fe9ccff6bc14b089` and artifact SHA-256 `f4f8c007240fd8f83d33b57381df318121081ef50a8e84370be06c2bf6914477`. These external input verification records are distinct from the result of the project build.

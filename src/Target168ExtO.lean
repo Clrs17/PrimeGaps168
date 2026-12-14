@@ -194,7 +194,7 @@ theorem mass_product_le {u v : Item i x w} {e : Hits x w} (hx : 1 < x)
   obtain ⟨p,hp,rfl⟩ := mem_image.mp hz
   exact physical_nonneg hx (Nat.prime_of_mem_primeFactors hp).pos
 
-theorem mass_product_le_y {j k : ℕ} {u v : Item i x w} (hx : 1 < x)
+theorem mass_product_le_y {j k : ℕ} {u v : Item i x w} {e : Hits x w} (hx : 1 < x)
     (hu : coeff trial (GateAuditSel.smallSlot j) u ≠ 0)
     (hv : coeff trial (GateAuditSel.smallSlot k) v ≠ 0)
     (ha : amp (key u) (key v) e ≠ 0) :

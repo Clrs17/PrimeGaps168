@@ -37,9 +37,9 @@ All generated numerical files go to `numerics/runtime` or `numerics/replayed`, e
 
 ## Included source and data closure
 
-- **1061 Lean modules** reachable from `Target168ExtZAssembly`, `Target168ExtZAudit`, `Target168ExtEUniversal`, and `Target168ExtMIndex`.
+- **1061 Lean modules** reachable from `Target168ExtZAssembly`, `Target168ExtZAudit`, `Target168ExtEUniversal`, and `Target168ExtMIndex`; 1059 are compiled locally and two are supplied as explicit verified inputs.
 - **35 core JSON receipts**, **54 parent-tree JSON files**, one manifest, the 60-cell table, and the 170-cell index.
 - **30 numerical generator programs**, the NTT C helper, the E JavaScript generator and emitter, and release replay drivers.
 - One numerical reference copy of `Target168RoughWitness.lean`, used by the independent NTT generator. It is outside `src/` so Lean cannot load duplicate declarations alongside `Target168GateAuditPhysical`.
 
-`SOURCE_MANIFEST.tsv` identifies the source and release hash of every Lean module. `SHA256SUMS.txt` covers every uploaded file. There are no dependency requirements on an existing `.tools` installation, compiled project artifact, SSH account, remote workspace, proxy, or agent configuration.
+`SOURCE_MANIFEST.tsv` identifies the source and release hash of every Lean module. `SHA256SUMS.txt` covers every uploaded file. The locally verified 186 projection and unchanged Opening cache are included in `external_inputs/` with fixed source and artifact hashes in `PROVENANCE.tsv`; these are the only precompiled project inputs. No existing `.tools` installation, SSH account, remote workspace, proxy, agent configuration, hidden local search path, or undeclared source directory is required.

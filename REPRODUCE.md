@@ -12,6 +12,8 @@ git checkout <RELEASE_COMMIT_SHA>
 
 Use the commit supplied with the release or server run, then record `git rev-parse HEAD`. Install Lean 4.35.0 through elan, Git, and Python 3.12 or newer. Exact dependency revisions and optional numerical tools are listed in `DEPENDENCIES.md`.
 
+The locally verified external 186 projection and the unchanged Opening cache are included under `external_inputs/`. Their source and artifact SHA-256 values are recorded in `external_inputs/PROVENANCE.tsv` and checked before the formal build. The 186 input's completed local verification is separate from the project build being reproduced here.
+
 ## 2. Verify uploaded bytes and the source closure
 
 ```bash
@@ -80,7 +82,7 @@ From a fresh checkout without `.lake`:
 python -B scripts/reproduce.py
 ```
 
-The script performs the static checks and standard numerical checks, clones and verifies all nine pinned git dependencies, creates the relative log directories used by existing `run_cmd` statements, and builds these `.olean` targets and their dependencies:
+The script performs the static checks and standard numerical checks, clones and verifies all nine pinned git dependencies, validates and materializes the two explicit external inputs, creates the relative log directories used by existing `run_cmd` statements, and builds these `.olean` targets and their dependencies:
 
 - `Target168ExtZAssembly`
 - `Target168ExtZAudit`
@@ -113,4 +115,4 @@ The theorem still has the seven analytic parameters and `PreKN.HighIntegrals` sh
 
 ## 6. Record the build status
 
-The release was checked by incremental compilation of the two Z entry modules on Lean 4.35.0 and by the static and numerical suites documented in `VERIFICATION.md`. A fresh standalone server build was not run before upload. The server should record the immutable commit, dependency revisions, build exit codes, and Audit output before treating the standalone build as verified.
+The release was checked by incremental compilation of the two Z entry modules on Lean 4.35.0 and by the static and numerical suites documented in `VERIFICATION.md`. The subsequent `ProjectFix` server run completed the standard reproduction command with exit 0 and 10105 jobs. Direct Assembly and Audit compilations both exited 0; their `#print axioms` output for `distribution_root`, `margin_values_actual`, and `gap168` is exactly `[propext, Classical.choice, Quot.sound]`.

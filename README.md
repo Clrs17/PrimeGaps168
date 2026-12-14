@@ -73,13 +73,13 @@ python -B scripts/check_release.py --require-sums
 python -B scripts/reproduce.py
 ```
 
-The reproduction script checks the release, verifies the certificates, clones each pinned dependency without running a version-upgrading `lake update`, and builds the four roots and their **1061 local Lean modules**. It uses the official Mathlib cache by default. For an all-source dependency build, use:
+The reproduction script checks the release, verifies the certificates, clones each pinned dependency without running a version-upgrading `lake update`, and builds the four roots and their **1059 locally compiled Lean modules**. Two further modules in the 1061-module source closure are materialized from `external_inputs/`, giving 10105 build jobs. It uses the official Mathlib cache by default. For an all-source dependency build, use:
 
 ```bash
 python -B scripts/reproduce.py --no-cache
 ```
 
-See `REPRODUCE.md` for numerical replay, optional NTT and E generation, and `DEPENDENCIES.md` for every external version and retrieval method. No precompiled project `.olean`, hidden local search path, or undeclared source directory is used by the server build.
+See `REPRODUCE.md` for numerical replay, optional NTT and E generation, and `DEPENDENCIES.md` for every external version and retrieval method. The external 186 projection is a verified external input on the local machine; its source and artifact SHA-256 are fixed in `external_inputs/PROVENANCE.tsv` and checked by the reproduction script. The unchanged Opening cache is recorded separately in the same file. No hidden local search path or undeclared source directory is used.
 
 ## Verification status
 
@@ -87,13 +87,13 @@ See `REPRODUCE.md` for numerical replay, optional NTT and E generation, and `DEP
 - The release copies of `Target168ExtZAssembly` and `Target168ExtZAudit` also compiled incrementally with exit 0. The three public results print exactly `[propext, Classical.choice, Quot.sound]`. This axiom report does not remove the explicit theorem parameters listed above.
 - Static closure, source hashes, all certificate cross-checks, the high integral replay, and the M generator comparison passed locally.
 - The mass, integer, and packed generators also passed with python-flint 0.9.0, including exact D/N and all three lower-gate comparisons.
-- The independent all-source server build is **still running** as a separate final test at this revision; no server final-test success claim is made.
+- The server `ProjectFix` run of `python -B scripts/reproduce.py` completed with exit 0 and 10105 jobs. Direct Assembly and Audit compilations also exited 0. The external 186 input was verified locally before packaging; this verification status is separate from the result of the project build.
 
 Detailed records are in `VERIFICATION.md` and `verification/`.
 
 ## Source fidelity and contributions
 
-The release contains the actual frozen source variants selected by the Z search order, including the single physical 186 projection and the PreS `IncidenceShearedBox`. Only Chinese comments were removed from 15 Lean files (298 comments). Declarations, proofs, imports, namespaces, options, and numerical literals were preserved; `SOURCE_MANIFEST.tsv` records original and release SHA256 values plus a comment-free code-projection hash for every module.
+The release contains the actual frozen source variants selected by the Z search order, including the single physical 186 projection and the PreS `IncidenceShearedBox`. Chinese comments were removed from 15 Lean files (298 comments). Two scope-only repairs restore the missing `SSelection` variables in `Target168ExtTS` and the `Hits` binder in `Target168ExtO`; the theorem statements, proof bodies, imports, namespaces, options, and numerical literals are otherwise preserved. `SOURCE_MANIFEST.tsv` records original and release SHA256 values plus a comment-free code-projection hash for every module.
 
 Kimi K3.1 Pro designed the mathematical route, carried out the main derivations, closed the proof, and performed the final assembly formalization. OpenAI GPT 6.2 Astra contributed independent auditing, verification, corrections, and several inputs. MiniMax M4 contributed part of the formal translation. Xinrui Li supplied the prompts, assigned tasks, and organized the work.
 

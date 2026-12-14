@@ -11,6 +11,12 @@ ROOT = Path(__file__).resolve().parent.parent
 HAN = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 IMPORT = re.compile(r"(?m)^\s*import\s+(?:all\s+)?([A-Za-z_][A-Za-z0-9_.']*)")
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|native_decide)\b")
+EXTERNAL_INPUTS = {
+    "external_inputs/PrimeGaps186.olean": "44cd6692f9c7b921e75fb04f2d30c1e2d158cc8d47d1b768bea47b3495c8ef8a",
+    "external_inputs/PrimeGaps186Projection.lean": "2cc360d8690166a064a59bb4335db4896e0fb42b4c580b86c7a643a0b02255e1",
+    "external_inputs/Target168PeriodFrontOpening.olean": "f4f8c007240fd8f83d33b57381df318121081ef50a8e84370be06c2bf6914477",
+    "external_inputs/Target168PeriodFrontOpening.lean": "30f8ebd0f4887b02fd4327a33490903ceb7fe9cb922b23f1fe9ccff6bc14b089",
+}
 
 
 def sha(path):
@@ -58,6 +64,8 @@ def projection(text):
 
 
 def generated(relative):
+    if relative.parts[0] == "external_inputs":
+        return False
     parts = relative.parts
     return (parts[0] in {".git", ".lake", "build", "logs", ".tools", "__pycache__"}
             or relative.name in {"SHA256SUMS.txt", "prime-gaps-168-upload.zip"}
@@ -120,6 +128,19 @@ def check_configuration():
     print("Build configuration: Lean 4.35.0 and nine fixed git revisions are pinned.")
 
 
+def check_external_inputs():
+    for relative, wanted in EXTERNAL_INPUTS.items():
+        path = ROOT / relative
+        assert path.is_file() and sha(path) == wanted, relative
+    for relative in ("external_inputs/PrimeGaps186Projection.lean",
+                     "external_inputs/Target168PeriodFrontOpening.lean"):
+        text = (ROOT / relative).read_bytes().decode("utf-8")
+        assert not FORBIDDEN.search(projection(text)), relative
+        assert not HAN.search(text), relative
+    assert sha(ROOT / "external_inputs/Target168PeriodFrontOpening.lean") == sha(ROOT / "src/Target168PeriodFrontOpening.lean")
+    print("External inputs: locally verified 186 projection and unchanged Opening cache, with fixed SHA-256.")
+
+
 def check_certificates():
     core = list((ROOT / "numerics/results").glob("*.json"))
     parents = list((ROOT / "numerics/parent_data").glob("K*.json"))
@@ -162,12 +183,15 @@ def main():
     args = parser.parse_args()
     check_manifest()
     check_configuration()
+    check_external_inputs()
     check_certificates()
     for path in ROOT.rglob("*"):
         if not path.is_file():
             continue
         relative = path.relative_to(ROOT)
         if generated(relative):
+            continue
+        if relative.parts[0] == "external_inputs" and relative.suffix == ".olean":
             continue
         assert path.suffix not in {".olean", ".ilean", ".pyc", ".zip"}, relative
         lowered_parts = [part.lower() for part in relative.parts]

@@ -172,6 +172,8 @@ noncomputable def commonSSelection (M : Physical) {H A a u I l γ : ℝ} (dual :
 
 namespace SSelection
 
+variable {M : Physical} {γ d e f : ℝ} {dual : Bool}
+
 theorem period (S : SSelection M γ d e f dual) {H l a : ℝ}
     (hc : SAudit.Cell H l a γ d e f dual) (hql : l ≤ M.q) (hqu : M.q ≤ l+0.000004) :
     0.000002 ≤ attainedSigma M γ S.V S.B ∧
