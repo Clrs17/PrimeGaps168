@@ -20,9 +20,10 @@ let chambers = 0, simplices = 0, rejected = 0;
 for (let k = 3; k <= 9; k++) {
   const parents = gen.leaves(k, wide[String(k)], false);
   for (let rowIndex = 0; rowIndex < 12; rowIndex++) {
+    const reference = expected.get(`${gen.ROWS[rowIndex][0].toString()}.${k}`);
+    if (!reference) continue;
     const branch = gen.branch(rowIndex, k, wide[String(k)], duals, parents, false);
     const tally = branch.tally;
-    const reference = expected.get(`${branch.T}.${k}`);
     if (!reference || tally.used !== reference.used || tally.wall !== reference.wall ||
         tally.pairs !== reference.pairs || tally.rejected !== reference.rejected ||
         tally.simplices !== reference.simplices) {

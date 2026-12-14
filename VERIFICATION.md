@@ -49,6 +49,8 @@ The three public results print exactly `[propext, Classical.choice, Quot.sound]`
 
 `verification/core-generators.log` records a successful python-flint 0.9.0 run of the mass, integer, and packed generators without `--write`, including exact erasure, D/N, three raw lower-gate values, and all cap comparisons.
 
+The release-path-aware NTT checker also passed all four original receipts, and the corrected Node driver generated all 60 E branches with 344 chambers, 1166 parent simplices, and 1993 rejected branches.
+
 ## Project build and external inputs
 
 The `ProjectFix` server run used Lean 4.35.0 and the nine fixed dependency revisions. `python -B scripts/reproduce.py` exited 0 after completing 10105 jobs. Direct Assembly and Audit compilations both exited 0. The three public results print exactly `[propext, Classical.choice, Quot.sound]`; the seven analytic parameters and the 60 fixed integral premises remain explicit theorem parameters.
