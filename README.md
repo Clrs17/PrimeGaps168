@@ -4,6 +4,12 @@ PrimeGaps168 is a Lean 4 formalization of the fixed 37-dimensional F3 witness-2 
 
 The main theorem is **conditional on seven explicit analytic literature inputs and 60 explicit fixed integral inequalities**. These hypotheses are ordinary Lean parameters, not eliminated hypotheses and not claims that the three basic logical axioms suffice by themselves.
 
+## Paper
+
+*Prime gaps of at most 168 from a 37-dimensional sieve: Explicit analytic inputs and a finite integral certificate*, by Xinrui Li, Zhejiang University.
+
+**Hexagon: `2612.01881`**. The compiled paper is available at [`paper/main.pdf`](paper/main.pdf). Its statement of the main theorem retains the same seven analytic inputs and 60 fixed integral inequalities as the Lean assembly.
+
 ## Main theorem
 
 The public entry point is `PrimeGap37.ExtZ.gap168` in `src/Target168ExtZAssembly.lean`:
@@ -81,12 +87,14 @@ See `REPRODUCE.md` for numerical replay, optional NTT and E generation, and `DEP
 - The release copies of `Target168ExtZAssembly` and `Target168ExtZAudit` also compiled incrementally with exit 0. The three public results print exactly `[propext, Classical.choice, Quot.sound]`. This axiom report does not remove the explicit theorem parameters listed above.
 - Static closure, source hashes, all certificate cross-checks, the high integral replay, and the M generator comparison passed locally.
 - The mass, integer, and packed generators also passed with python-flint 0.9.0, including exact D/N and all three lower-gate comparisons.
-- The independent all-source server build has **not been run**. It is intentionally left for the server; no server final-test claim is made.
+- The independent all-source server build is **still running** as a separate final test at this revision; no server final-test success claim is made.
 
 Detailed records are in `VERIFICATION.md` and `verification/`.
 
 ## Source fidelity and contributions
 
 The release contains the actual frozen source variants selected by the Z search order, including the single physical 186 projection and the PreS `IncidenceShearedBox`. Only Chinese comments were removed from 15 Lean files (298 comments). Declarations, proofs, imports, namespaces, options, and numerical literals were preserved; `SOURCE_MANIFEST.tsv` records original and release SHA256 values plus a comment-free code-projection hash for every module.
+
+Kimi K3.1 Pro designed the mathematical route, carried out the main derivations, closed the proof, and performed the final assembly formalization. OpenAI GPT 6.2 Astra contributed independent auditing, verification, corrections, and several inputs. MiniMax M4 contributed part of the formal translation. Xinrui Li supplied the prompts, assigned tasks, and organized the work.
 
 Numerical JSON data are byte-preserved. Generator changes are limited to documented release-relative paths and output directories. See `CONTRIBUTING.md` for the review and contribution requirements, and `THIRD_PARTY_NOTICES.md` for upstream attribution. The project is distributed under Apache-2.0; see `LICENSE`.
