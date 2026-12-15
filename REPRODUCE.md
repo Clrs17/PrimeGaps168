@@ -72,7 +72,7 @@ With Node.js 22.14.0:
 node numerics/geometry/replay.js
 ```
 
-This regenerates all 60 full E branches as JSON and Lean files under `numerics/replayed/geometry`, using exact BigInt arithmetic. It was not run in the local environment because Node was unavailable. The independent Python structural and exact-fee checks of the uploaded E data were run successfully.
+This regenerates all 60 full E branches as JSON and Lean files under `numerics/replayed/geometry`, using exact BigInt arithmetic. The local environment did not run Node because it was unavailable; the independent Python structural and exact-fee checks of the uploaded E data were run successfully. The later server `ProjectFix` run completed the original Node E replay with exit 0 and verified that all 60 Lean files and 60 JSON files were byte-identical to the independent E60 outputs.
 
 ## 4. Build the formal development
 

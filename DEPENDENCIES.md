@@ -7,7 +7,7 @@
 - **Git** for retrieving pinned dependencies.
 - **Python 3.12 or newer** for integrity checks and the reproduction driver. The recorded local interpreter was Python 3.12.7.
 
-`lean-toolchain`, `lakefile.toml`, and `lake-manifest.json` are sufficient for the Lake configuration. `scripts/reproduce.py` clones each repository below and checks out the exact detached revision. It verifies existing checkouts instead of replacing them. No `lake update`, GRH path package, local `.olean`, or original-worktree search path is used.
+`lean-toolchain`, `lakefile.toml`, and `lake-manifest.json` are sufficient for the Lake configuration. `scripts/reproduce.py` clones each repository below and checks out the exact detached revision. It verifies existing checkouts instead of replacing them. No `lake update`, GRH path package, undeclared local `.olean`, or original-worktree search path is used.
 
 | Package | Retrieval URL | Fixed revision |
 |---|---|---|

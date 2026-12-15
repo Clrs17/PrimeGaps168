@@ -2,15 +2,15 @@
 
 PrimeGaps168 is a Lean 4 formalization of the fixed 37-dimensional F3 witness-2 argument for a prime-gap bound of 168. The project repository is <https://github.com/Clrs17/PrimeGaps168>.
 
-The main theorem is **conditional on seven explicit analytic literature inputs and 60 explicit fixed integral inequalities**. These hypotheses are ordinary Lean parameters, not eliminated hypotheses and not claims that the three basic logical axioms suffice by themselves.
+The paper states the mathematical theorem \(H_1\leq168\) unconditionally. The Lean entry point `PrimeGap37.ExtZ.gap168` exposes seven explicit analytic literature inputs and 60 explicit fixed integral inequalities as function arguments. These parameters form the formal interface to the published results and certified numerical statements used by the proof.
 
 ## Paper
 
-*Prime gaps of at most 168 from a 37-dimensional sieve: Explicit analytic inputs and a finite integral certificate*, by Xinrui Li, Zhejiang University.
+*Prime gaps of at most 168 from a 37-dimensional sieve: Finite integral certification and a Lean assembly*, by Xinrui Li, Zhejiang University.
 
-**Hexagon: `2612.01881`**. The compiled paper is available at [`paper/main.pdf`](paper/main.pdf). Its statement of the main theorem retains the same seven analytic inputs and 60 fixed integral inequalities as the Lean assembly.
+**Hexagon: `2612.01881`**. The compiled 52-page paper is available at [`paper/main.pdf`](paper/main.pdf). It presents the unconditional mathematical theorem; the formal interface below records the exact Lean arguments.
 
-## Main theorem
+## Formal entry point
 
 The public entry point is `PrimeGap37.ExtZ.gap168` in `src/Target168ExtZAssembly.lean`:
 
@@ -31,7 +31,7 @@ PrimeGap37.ExtZ.gap168 :
 
 `PrimeGap37.ExtZ.distribution_root` constructs the actual `RoughChoice.Distribution RoughChoice.root`. `PrimeGap37.ExtZ.margin_values_actual` supplies the margin from `PreKN.HighIntegrals`. The final call uses the original `PrimeGap37.RoughCost.conditional_values` with its eight arguments instantiated.
 
-## The seven analytic inputs
+## The seven analytic inputs in the Lean interface
 
 1. `ExtR5.DeligneKatzRankFour 19`: the normalized fourth hyper-Kloosterman bound for primes at least 19, following Polymath8a §6.7, Proposition 6.9 and Remark 6.10 with `m = 4`. Small primes are handled separately in Lean.
 2. `PreFlat.WeilTwo`: the pointwise rank-two Weil bound for the zero-extended uncorrected trace.

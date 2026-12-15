@@ -1,6 +1,6 @@
 # Third-party notices
 
-The release is under Apache License 2.0 (`LICENSE`). The source files retain their upstream attribution comments. Modifications for this release consist of comment removal in 15 files and release-specific build, verification, and path configuration.
+The release is under Apache License 2.0 (`LICENSE`). The source files retain their upstream attribution comments. Modifications for this release include comment removal in 15 files, two scope-only binder restorations, and release-specific build, verification, replay, and path configuration.
 
 ## Incorporated proof developments
 
@@ -18,6 +18,6 @@ Lean and Mathlib are distributed under Apache-2.0. Their transitive packages are
 
 ## Mathematical literature
 
-The formal statement uses explicit literature-layer assumptions associated with Polymath8a; Fouvry, Kowalski, and Michel; Song–Yue; Deligne; Katz; Fu; Laumon; and the QST results identified in the proof comments. No paper PDF is redistributed in this package. The seven actual Lean input types are listed in `README.md` and printed in `verification/local-Target168ExtZAudit.log`.
+The formal statement uses explicit literature-layer assumptions associated with Polymath8a; Fouvry, Kowalski, and Michel; Song–Yue; Deligne; Katz; Fu; Laumon; and the QST results identified in the proof comments. The paper PDF is included at `paper/main.pdf`. The seven actual Lean input types are listed in `README.md` and printed in `verification/local-Target168ExtZAudit.log`.
 
 The fixed numerical certificates and replay programs are included as project data. Their internal hashes and historical path metadata are retained to preserve receipt integrity; those metadata strings are not build dependencies.
